@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #1C2833;
+  padding: 20pt 40pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 32pt;
+  margin: 0;
+  font-weight: bold;
+}
+.content {
+  padding: 20pt 40pt 25pt 40pt;
+  flex: 1;
+  display: flex;
+  gap: 20pt;
+}
+.left-section {
+  flex: 1;
+}
+.chart-container {
+  width: 100%;
+  height: 200pt;
+  background: #FFFFFF;
+  border-radius: 4pt;
+  padding: 15pt;
+}
+.right-section {
+  width: 280pt;
+}
+.financial-box {
+  background: #FFFFFF;
+  padding: 11pt;
+  border-radius: 4pt;
+  margin-bottom: 9pt;
+}
+.box-title {
+  color: #5D6D7E;
+  font-size: 12pt;
+  margin: 0 0 8pt 0;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.box-value {
+  color: #1C2833;
+  font-size: 22pt;
+  margin: 0;
+  font-weight: bold;
+}
+.box-subtitle {
+  color: #5D6D7E;
+  font-size: 10pt;
+  margin: 3pt 0 0 0;
+}
+.box-highlight {
+  border-left: 5pt solid #2ECC71;
+}
+.box-warning {
+  border-left: 5pt solid #F39C12;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Análise Financeira</h1>
+</div>
+<div class="content">
+  <div class="left-section">
+    <div id="chart" class="chart-container placeholder"></div>
+  </div>
+  <div class="right-section">
+    <div class="financial-box box-highlight">
+      <p class="box-title">Recebido</p>
+      <p class="box-value">R$ 6.000</p>
+      <p class="box-subtitle">2 projetos pagos (40%)</p>
+    </div>
+    <div class="financial-box box-warning">
+      <p class="box-title">A Receber</p>
+      <p class="box-value">R$ 9.000</p>
+      <p class="box-subtitle">3 projetos pendentes (60%)</p>
+    </div>
+    <div class="financial-box">
+      <p class="box-title">Total</p>
+      <p class="box-value">R$ 15.000</p>
+      <p class="box-subtitle">Portfolio completo</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

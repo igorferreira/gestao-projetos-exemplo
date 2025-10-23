@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #F39C12;
+  padding: 20pt 40pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 28pt;
+  margin: 0;
+  font-weight: bold;
+}
+.subtitle {
+  color: #FFFFFF;
+  font-size: 14pt;
+  margin: 5pt 0 0 0;
+  opacity: 0.9;
+}
+.content {
+  padding: 25pt 40pt 30pt 40pt;
+  flex: 1;
+  display: flex;
+  gap: 25pt;
+}
+.left-column {
+  flex: 1.2;
+}
+.right-column {
+  flex: 1;
+}
+.section-title {
+  color: #1C2833;
+  font-size: 15pt;
+  margin: 0 0 10pt 0;
+  font-weight: bold;
+}
+.text-content {
+  color: #2C3E50;
+  font-size: 12pt;
+  margin: 0 0 12pt 0;
+  line-height: 1.4;
+}
+.tech-list {
+  margin: 0;
+  padding: 0 0 0 20pt;
+  color: #2C3E50;
+  font-size: 11pt;
+  line-height: 1.6;
+}
+.info-box {
+  background: #FFFFFF;
+  padding: 10pt;
+  border-radius: 4pt;
+  margin-bottom: 9pt;
+  border-left: 4pt solid #F39C12;
+}
+.info-label {
+  color: #5D6D7E;
+  font-size: 10pt;
+  margin: 0 0 4pt 0;
+  font-weight: bold;
+}
+.info-value {
+  color: #1C2833;
+  font-size: 14pt;
+  margin: 0;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Integração Multi-CRM</h1>
+  <p class="subtitle">Aguardando Aprovação do Cliente</p>
+</div>
+<div class="content">
+  <div class="left-column">
+    <p class="section-title">Descrição</p>
+    <p class="text-content">Solução de integração bidirecional entre Salesforce e HubSpot, permitindo sincronização automática de contatos, deals e atividades em tempo real.</p>
+
+    <p class="section-title">Stack Técnica</p>
+    <ul class="tech-list">
+      <li>Backend: Python 3.11, FastAPI, Celery</li>
+      <li>Queue: Redis (pub/sub)</li>
+      <li>Database: MongoDB (logs e auditoria)</li>
+      <li>Infrastructure: Docker, AWS ECS, CloudWatch</li>
+    </ul>
+  </div>
+  <div class="right-column">
+    <div class="info-box">
+      <p class="info-label">Status</p>
+      <p class="info-value">Aguardando QAS</p>
+    </div>
+    <div class="info-box">
+      <p class="info-label">Valor</p>
+      <p class="info-value">R$ 3.000,00</p>
+    </div>
+    <div class="info-box">
+      <p class="info-label">Pagamento</p>
+      <p class="info-value">Pendente</p>
+    </div>
+    <div class="info-box">
+      <p class="info-label">Desenvolvimento</p>
+      <p class="info-value">100% Completo</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

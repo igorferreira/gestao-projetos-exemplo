@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex;
+}
+.left-panel {
+  width: 280pt;
+  background: #1C2833;
+  padding: 40pt 30pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 28pt;
+  margin: 0 0 30pt 0;
+  font-weight: bold;
+}
+.chart-placeholder {
+  width: 100%;
+  height: 250pt;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4pt;
+}
+.right-panel {
+  flex: 1;
+  padding: 40pt 35pt;
+}
+.project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.project-item {
+  background: #FFFFFF;
+  margin-bottom: 12pt;
+  padding: 15pt;
+  border-left: 5pt solid #2ECC71;
+  border-radius: 4pt;
+}
+.project-item.pending {
+  border-left-color: #F39C12;
+}
+.project-item.progress {
+  border-left-color: #3498DB;
+}
+.project-title {
+  color: #1C2833;
+  font-size: 13pt;
+  margin: 0;
+  font-weight: bold;
+}
+.project-status {
+  color: #5D6D7E;
+  font-size: 11pt;
+  margin: 3pt 0 0 0;
+}
+</style>
+</head>
+<body>
+<div class="left-panel">
+  <h1>Status dos Projetos</h1>
+  <div id="chart" class="chart-placeholder placeholder"></div>
+</div>
+<div class="right-panel">
+  <ul class="project-list">
+    <li class="project-item">
+      <p class="project-title">Portal de Onboarding</p>
+      <p class="project-status">Concluído - R$ 3.000 (Pago)</p>
+    </li>
+    <li class="project-item">
+      <p class="project-title">Dashboard Analytics</p>
+      <p class="project-status">Concluído - R$ 3.000 (Pago)</p>
+    </li>
+    <li class="project-item pending">
+      <p class="project-title">Integração Multi-CRM</p>
+      <p class="project-status">Aguardando Cliente - R$ 3.000</p>
+    </li>
+    <li class="project-item pending">
+      <p class="project-title">Sistema de Notificações</p>
+      <p class="project-status">Aguardando Cliente - R$ 3.000</p>
+    </li>
+    <li class="project-item progress">
+      <p class="project-title">Migração Cloud AWS</p>
+      <p class="project-status">Em Andamento - R$ 3.000</p>
+    </li>
+  </ul>
+</div>
+</body>
+</html>

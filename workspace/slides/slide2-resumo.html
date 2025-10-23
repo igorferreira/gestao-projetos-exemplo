@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #1C2833;
+  padding: 20pt 40pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 32pt;
+  margin: 0;
+  font-weight: bold;
+}
+.content {
+  padding: 30pt 40pt;
+  flex: 1;
+}
+.stats-container {
+  display: flex;
+  gap: 20pt;
+  margin-bottom: 30pt;
+}
+.stat-box {
+  flex: 1;
+  background: #FFFFFF;
+  padding: 20pt;
+  border-left: 6pt solid #F39C12;
+  border-radius: 4pt;
+}
+.stat-number {
+  color: #1C2833;
+  font-size: 36pt;
+  margin: 0;
+  font-weight: bold;
+}
+.stat-label {
+  color: #5D6D7E;
+  font-size: 14pt;
+  margin: 5pt 0 0 0;
+}
+.summary-text {
+  color: #2C3E50;
+  font-size: 14pt;
+  margin: 0;
+  line-height: 1.6;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Resumo Executivo</h1>
+</div>
+<div class="content">
+  <div class="stats-container">
+    <div class="stat-box">
+      <p class="stat-number">5</p>
+      <p class="stat-label">Projetos Ativos</p>
+    </div>
+    <div class="stat-box">
+      <p class="stat-number">R$ 15k</p>
+      <p class="stat-label">Valor Total</p>
+    </div>
+    <div class="stat-box">
+      <p class="stat-number">40%</p>
+      <p class="stat-label">Concluídos</p>
+    </div>
+  </div>
+  <p class="summary-text"><b>Status Atual:</b> 2 projetos concluídos e pagos (R$ 6.000), 1 projeto em desenvolvimento ativo, e 2 projetos aguardando validação do cliente para conclusão e faturamento.</p>
+</div>
+</body>
+</html>
